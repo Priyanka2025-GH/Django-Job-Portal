@@ -1,0 +1,1 @@
+Accounts module for the Job Portal project. This module handles user registration, login, and logout functionalities. It is built with Django's built-in authentication system and uses simple templates for the user interface.
