@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Recruiter Dashboard</title>
+</head>
+<body>
+
+<h1>Recruiter Dashboard</h1>
+
+<a href="{% url 'post_job' %}">Post New Job</a>
+
+<h2>My Posted Jobs</h2>
+
+{% for job in jobs %}
+
+    <h3>{{ job.title }}</h3>
+    <p>Location: {{ job.location }}</p>
+    <p>Salary: {{ job.salary }}</p>
+    <p>Active: {{ job.is_active }}</p>
+
+    <hr>
+
+{% empty %}
+    <p>You have not posted any jobs.</p>
+{% endfor %}
+
+<a href="{% url 'home' %}">Back to Home</a>
+
+</body>
+</html>
