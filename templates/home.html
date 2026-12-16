@@ -1,0 +1,125 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobPortal - Find Your Dream Job</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">JobPortal</div>
+
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="#jobs">Find Jobs</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#about">About Us</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="#" class="login-btn">Login</a>
+            <a href="#" class="register-btn">Register</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Find Your Dream Job Today</h1>
+
+        <p>
+            Discover thousands of job opportunities.
+            Start your career journey with us.
+        </p>
+
+        <div class="search-box">
+            <input type="text" placeholder="Job title or skills">
+            <input type="text" placeholder="Enter location">
+            <button>Search Jobs</button>
+        </div>
+    </section>
+
+
+    <!-- Latest Jobs -->
+    <section class="latest-jobs" id="jobs">
+        <h2>Latest Job Opportunities</h2>
+        <p>Find your next career opportunity</p>
+
+        <div class="job-container">
+            <div class="job-card">
+                <h3>Python Developer</h3>
+                <p>ABC Technologies</p>
+                <p>Pune</p>
+                <p>Full Time</p>
+                <button>View Details</button>
+            </div>
+
+            <div class="job-card">
+                <h3>Data Analyst</h3>
+                <p>XYZ Solutions</p>
+                <p>Mumbai</p>
+                <p>Full Time</p>
+                <button>View Details</button>
+            </div>
+
+            <div class="job-card">
+                <h3>Web Developer</h3>
+                <p>Tech Solutions</p>
+                <p>Pune</p>
+                <p>Internship</p>
+                <button>View Details</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="categories">
+        <h2>Popular Job Categories</h2>
+        <p>Explore jobs based on your interests</p>
+
+        <div class="category-container">
+            <div class="category-card">
+                <h3>Python Developer</h3>
+                <p>Python related jobs</p>
+            </div>
+
+            <div class="category-card">
+                <h3>Web Developer</h3>
+                <p>Frontend and Backend jobs</p>
+            </div>
+
+            <div class="category-card">
+                <h3>Data Analyst</h3>
+                <p>Data analysis opportunities</p>
+            </div>
+
+            <div class="category-card">
+                <h3>Software Developer</h3>
+                <p>Software development jobs</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section class="about" id="about">
+        <h2>About JobPortal</h2>
+        <p>
+            JobPortal connects job seekers with recruiters.
+            Candidates can explore opportunities and apply for jobs.
+            Recruiters can post job openings and find suitable candidates.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h3>JobPortal</h3>
+        <p>Connecting Talent With Opportunities</p>
+        <p>© 2026 JobPortal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
